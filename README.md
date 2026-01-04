@@ -13,7 +13,7 @@ Analyze sales data to understand performance trends and key metrics
 ## Key Metrics
 - Total Sales
 - Total Profit
-- Average Order Value
+- Sum of Average Order Value
 
 ## Key Insights
 - Electronics generates the highest sales among all categories.
